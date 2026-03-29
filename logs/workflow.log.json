@@ -1,0 +1,4865 @@
+[
+  {
+    "timestamp": "2026-03-29T10:11:08.328Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:08.335Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Stakeholders expect measurable KPIs and transparency",
+      "metrics": {
+        "velocity": "44%",
+        "confidence": "95%"
+      },
+      "context": "Gathered simulated data for Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:08.339Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 44%.",
+      "focus": "Stakeholders expect measurable KPIs and transparency"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:08.341Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "44%",
+      "confidence": "95%",
+      "generatedAt": "2026-03-29T10:11:08.341Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:08.343Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "warning",
+    "message": "Missing keywords: report",
+    "details": {
+      "stepId": "intake",
+      "success": false,
+      "missing": [
+        "report"
+      ],
+      "notes": "Missing keywords: report"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:08.346Z",
+    "agent": "MonitorAgent",
+    "step": "Understand Requirements",
+    "status": "warning",
+    "message": "Retrying step (attempt 2) after verification failure: Missing keywords: report",
+    "details": {
+      "missing": [
+        "report"
+      ],
+      "attempt": 1
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:08.348Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Stakeholders expect measurable KPIs and transparency",
+      "metrics": {
+        "velocity": "61%",
+        "confidence": "87%"
+      },
+      "context": "Gathered simulated data for Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:08.350Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 61%.",
+      "focus": "Stakeholders expect measurable KPIs and transparency"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:08.352Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "61%",
+      "confidence": "87%",
+      "generatedAt": "2026-03-29T10:11:08.352Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:08.355Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "warning",
+    "message": "Missing keywords: report",
+    "details": {
+      "stepId": "intake",
+      "success": false,
+      "missing": [
+        "report"
+      ],
+      "notes": "Missing keywords: report"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:08.356Z",
+    "agent": "MonitorAgent",
+    "step": "Understand Requirements",
+    "status": "error",
+    "message": "Max retries reached for Understand Requirements",
+    "details": {
+      "missing": [
+        "report"
+      ],
+      "attempt": 2
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:08.359Z",
+    "agent": "WorkflowEngine",
+    "step": "Engine Failure",
+    "status": "error",
+    "message": "Verification failure for Understand Requirements",
+    "details": {
+      "currentStep": "Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:21.638Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:21.641Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Stakeholders expect measurable KPIs and transparency",
+      "metrics": {
+        "velocity": "86%",
+        "confidence": "84%"
+      },
+      "context": "Gathered simulated data for Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:21.642Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 86%.",
+      "focus": "Stakeholders expect measurable KPIs and transparency"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:21.643Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "86%",
+      "confidence": "84%",
+      "generatedAt": "2026-03-29T10:11:21.643Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:21.645Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "warning",
+    "message": "Missing keywords: report",
+    "details": {
+      "stepId": "intake",
+      "success": false,
+      "missing": [
+        "report"
+      ],
+      "notes": "Missing keywords: report"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:21.646Z",
+    "agent": "MonitorAgent",
+    "step": "Understand Requirements",
+    "status": "warning",
+    "message": "Retrying step (attempt 2) after verification failure: Missing keywords: report",
+    "details": {
+      "missing": [
+        "report"
+      ],
+      "attempt": 1
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:21.648Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Stakeholders expect measurable KPIs and transparency",
+      "metrics": {
+        "velocity": "78%",
+        "confidence": "95%"
+      },
+      "context": "Gathered simulated data for Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:21.650Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 78%.",
+      "focus": "Stakeholders expect measurable KPIs and transparency"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:21.651Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "78%",
+      "confidence": "95%",
+      "generatedAt": "2026-03-29T10:11:21.651Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:21.652Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "warning",
+    "message": "Missing keywords: report",
+    "details": {
+      "stepId": "intake",
+      "success": false,
+      "missing": [
+        "report"
+      ],
+      "notes": "Missing keywords: report"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:21.654Z",
+    "agent": "MonitorAgent",
+    "step": "Understand Requirements",
+    "status": "error",
+    "message": "Max retries reached for Understand Requirements",
+    "details": {
+      "missing": [
+        "report"
+      ],
+      "attempt": 2
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:11:21.655Z",
+    "agent": "WorkflowEngine",
+    "step": "Engine Failure",
+    "status": "error",
+    "message": "Verification failure for Understand Requirements",
+    "details": {
+      "currentStep": "Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:46.294Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:46.298Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Stakeholders expect measurable KPIs and transparency",
+      "metrics": {
+        "velocity": "48%",
+        "confidence": "92%"
+      },
+      "context": "Gathered simulated data for Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:46.300Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 48%.",
+      "focus": "Stakeholders expect measurable KPIs and transparency"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:46.302Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "48%",
+      "confidence": "92%",
+      "generatedAt": "2026-03-29T10:12:46.302Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:46.303Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "warning",
+    "message": "Missing keywords: report",
+    "details": {
+      "stepId": "intake",
+      "success": false,
+      "missing": [
+        "report"
+      ],
+      "notes": "Missing keywords: report"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:46.304Z",
+    "agent": "MonitorAgent",
+    "step": "Understand Requirements",
+    "status": "warning",
+    "message": "Retrying step (attempt 2) after verification failure: Missing keywords: report",
+    "details": {
+      "missing": [
+        "report"
+      ],
+      "attempt": 1
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:46.305Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Stakeholders expect measurable KPIs and transparency",
+      "metrics": {
+        "velocity": "51%",
+        "confidence": "92%"
+      },
+      "context": "Gathered simulated data for Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:46.312Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 51%.",
+      "focus": "Stakeholders expect measurable KPIs and transparency"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:46.313Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "51%",
+      "confidence": "92%",
+      "generatedAt": "2026-03-29T10:12:46.313Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:46.314Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "warning",
+    "message": "Missing keywords: report",
+    "details": {
+      "stepId": "intake",
+      "success": false,
+      "missing": [
+        "report"
+      ],
+      "notes": "Missing keywords: report"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:46.315Z",
+    "agent": "MonitorAgent",
+    "step": "Understand Requirements",
+    "status": "error",
+    "message": "Max retries reached for Understand Requirements",
+    "details": {
+      "missing": [
+        "report"
+      ],
+      "attempt": 2
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:46.316Z",
+    "agent": "WorkflowEngine",
+    "step": "Engine Failure",
+    "status": "error",
+    "message": "Verification failure for Understand Requirements",
+    "details": {
+      "currentStep": "Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:59.682Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:59.686Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Stakeholders expect measurable KPIs and transparency",
+      "metrics": {
+        "velocity": "55%",
+        "confidence": "87%"
+      },
+      "context": "Gathered simulated data for Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:59.688Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 55%.",
+      "focus": "Stakeholders expect measurable KPIs and transparency"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:59.690Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "55%",
+      "confidence": "87%",
+      "generatedAt": "2026-03-29T10:12:59.690Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:59.690Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "warning",
+    "message": "Missing keywords: report",
+    "details": {
+      "stepId": "intake",
+      "success": false,
+      "missing": [
+        "report"
+      ],
+      "notes": "Missing keywords: report"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:59.691Z",
+    "agent": "MonitorAgent",
+    "step": "Understand Requirements",
+    "status": "warning",
+    "message": "Retrying step (attempt 2) after verification failure: Missing keywords: report",
+    "details": {
+      "missing": [
+        "report"
+      ],
+      "attempt": 1
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:59.692Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Stakeholders expect measurable KPIs and transparency",
+      "metrics": {
+        "velocity": "74%",
+        "confidence": "93%"
+      },
+      "context": "Gathered simulated data for Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:59.693Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 74%.",
+      "focus": "Stakeholders expect measurable KPIs and transparency"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:59.694Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "74%",
+      "confidence": "93%",
+      "generatedAt": "2026-03-29T10:12:59.694Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:59.695Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "warning",
+    "message": "Missing keywords: report",
+    "details": {
+      "stepId": "intake",
+      "success": false,
+      "missing": [
+        "report"
+      ],
+      "notes": "Missing keywords: report"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:59.695Z",
+    "agent": "MonitorAgent",
+    "step": "Understand Requirements",
+    "status": "error",
+    "message": "Max retries reached for Understand Requirements",
+    "details": {
+      "missing": [
+        "report"
+      ],
+      "attempt": 2
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:12:59.696Z",
+    "agent": "WorkflowEngine",
+    "step": "Engine Failure",
+    "status": "error",
+    "message": "Verification failure for Understand Requirements",
+    "details": {
+      "currentStep": "Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:13:08.475Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:13:08.478Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Stakeholders expect measurable KPIs and transparency",
+      "metrics": {
+        "velocity": "42%",
+        "confidence": "83%"
+      },
+      "context": "Gathered simulated data for Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:13:08.480Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 42%.",
+      "focus": "Stakeholders expect measurable KPIs and transparency"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:13:08.481Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "42%",
+      "confidence": "83%",
+      "generatedAt": "2026-03-29T10:13:08.481Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:13:08.482Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "intake",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:13:08.483Z",
+    "agent": "ResearchAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "summarize",
+      "insight": "Legacy systems contribute to operational friction across teams",
+      "metrics": {
+        "velocity": "64%",
+        "confidence": "81%"
+      },
+      "context": "Gathered simulated data for Synthesize Summary"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:13:08.485Z",
+    "agent": "DecisionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "summarize",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Synthesize Summary using metric 64%.",
+      "focus": "Legacy systems contribute to operational friction across teams"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:13:08.485Z",
+    "agent": "ActionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "64%",
+      "confidence": "81%",
+      "generatedAt": "2026-03-29T10:13:08.485Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:13:08.486Z",
+    "agent": "VerificationAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "summarize",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:13:08.486Z",
+    "agent": "ResearchAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "email",
+      "insight": "Leadership is focused on rapid mobilization",
+      "metrics": {
+        "velocity": "59%",
+        "confidence": "93%"
+      },
+      "context": "Gathered simulated data for Draft Report Email"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:13:08.487Z",
+    "agent": "DecisionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "email",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Draft Report Email using metric 59%.",
+      "focus": "Leadership is focused on rapid mobilization"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:13:08.487Z",
+    "agent": "ActionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "59%",
+      "confidence": "93%",
+      "generatedAt": "2026-03-29T10:13:08.487Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:13:08.488Z",
+    "agent": "VerificationAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "email",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:13:08.488Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:23.417Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:23.419Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Stakeholders expect measurable KPIs and transparency",
+      "metrics": {
+        "velocity": "78%",
+        "confidence": "87%"
+      },
+      "context": "Gathered simulated data for Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:23.420Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 78%.",
+      "focus": "Stakeholders expect measurable KPIs and transparency"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:23.421Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "78%",
+      "confidence": "87%",
+      "generatedAt": "2026-03-29T10:14:23.421Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:23.422Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "warning",
+    "message": "Missing keywords: report",
+    "details": {
+      "stepId": "intake",
+      "success": false,
+      "missing": [
+        "report"
+      ],
+      "notes": "Missing keywords: report"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:23.423Z",
+    "agent": "MonitorAgent",
+    "step": "Understand Requirements",
+    "status": "warning",
+    "message": "Retrying step (attempt 2) after verification failure: Missing keywords: report",
+    "details": {
+      "missing": [
+        "report"
+      ],
+      "attempt": 1
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:23.423Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Stakeholders expect measurable KPIs and transparency",
+      "metrics": {
+        "velocity": "98%",
+        "confidence": "89%"
+      },
+      "context": "Gathered simulated data for Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:23.424Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 98%.",
+      "focus": "Stakeholders expect measurable KPIs and transparency"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:23.425Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "98%",
+      "confidence": "89%",
+      "generatedAt": "2026-03-29T10:14:23.425Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:23.425Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "warning",
+    "message": "Missing keywords: report",
+    "details": {
+      "stepId": "intake",
+      "success": false,
+      "missing": [
+        "report"
+      ],
+      "notes": "Missing keywords: report"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:23.426Z",
+    "agent": "MonitorAgent",
+    "step": "Understand Requirements",
+    "status": "error",
+    "message": "Max retries reached for Understand Requirements",
+    "details": {
+      "missing": [
+        "report"
+      ],
+      "attempt": 2
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:23.426Z",
+    "agent": "WorkflowEngine",
+    "step": "Engine Failure",
+    "status": "error",
+    "message": "Verification failure for Understand Requirements",
+    "details": {
+      "currentStep": "Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:49.487Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:49.489Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Stakeholders expect measurable KPIs and transparency",
+      "metrics": {
+        "velocity": "67%",
+        "confidence": "84%"
+      },
+      "context": "Gathered simulated data for Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:49.490Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 67%.",
+      "focus": "Stakeholders expect measurable KPIs and transparency"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:49.492Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "67%",
+      "confidence": "84%",
+      "generatedAt": "2026-03-29T10:14:49.492Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:49.493Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "intake",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:49.493Z",
+    "agent": "ResearchAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "summarize",
+      "insight": "Legacy systems contribute to operational friction across teams",
+      "metrics": {
+        "velocity": "34%",
+        "confidence": "92%"
+      },
+      "context": "Gathered simulated data for Synthesize Summary"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:49.494Z",
+    "agent": "DecisionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "summarize",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Synthesize Summary using metric 34%.",
+      "focus": "Legacy systems contribute to operational friction across teams"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:49.495Z",
+    "agent": "ActionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "34%",
+      "confidence": "92%",
+      "generatedAt": "2026-03-29T10:14:49.495Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:49.496Z",
+    "agent": "VerificationAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "summarize",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:49.497Z",
+    "agent": "ResearchAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "email",
+      "insight": "Leadership is focused on rapid mobilization",
+      "metrics": {
+        "velocity": "85%",
+        "confidence": "83%"
+      },
+      "context": "Gathered simulated data for Draft Report Email"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:49.497Z",
+    "agent": "DecisionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "email",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Draft Report Email using metric 85%.",
+      "focus": "Leadership is focused on rapid mobilization"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:49.498Z",
+    "agent": "ActionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "85%",
+      "confidence": "83%",
+      "generatedAt": "2026-03-29T10:14:49.498Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:49.499Z",
+    "agent": "VerificationAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "email",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:14:49.499Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:17:17.037Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:17:17.041Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Stakeholders expect measurable KPIs and transparency",
+      "metrics": {
+        "velocity": "46%",
+        "confidence": "97%"
+      },
+      "context": "Gathered simulated data for Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:17:17.042Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 46%.",
+      "focus": "Stakeholders expect measurable KPIs and transparency"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:17:17.044Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "46%",
+      "confidence": "97%",
+      "generatedAt": "2026-03-29T10:17:17.044Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:17:17.045Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "intake",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:17:17.046Z",
+    "agent": "ResearchAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "summarize",
+      "insight": "Legacy systems contribute to operational friction across teams",
+      "metrics": {
+        "velocity": "51%",
+        "confidence": "88%"
+      },
+      "context": "Gathered simulated data for Synthesize Summary"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:17:17.047Z",
+    "agent": "DecisionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "summarize",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Synthesize Summary using metric 51%.",
+      "focus": "Legacy systems contribute to operational friction across teams"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:17:17.048Z",
+    "agent": "ActionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "51%",
+      "confidence": "88%",
+      "generatedAt": "2026-03-29T10:17:17.048Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:17:17.049Z",
+    "agent": "VerificationAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "summarize",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:17:17.050Z",
+    "agent": "ResearchAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "email",
+      "insight": "Leadership is focused on rapid mobilization",
+      "metrics": {
+        "velocity": "70%",
+        "confidence": "89%"
+      },
+      "context": "Gathered simulated data for Draft Report Email"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:17:17.052Z",
+    "agent": "DecisionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "email",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Draft Report Email using metric 70%.",
+      "focus": "Leadership is focused on rapid mobilization"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:17:17.053Z",
+    "agent": "ActionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "70%",
+      "confidence": "89%",
+      "generatedAt": "2026-03-29T10:17:17.053Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:17:17.055Z",
+    "agent": "VerificationAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "email",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:17:17.056Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:01.633Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:01.638Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Stakeholders expect measurable KPIs and transparency",
+      "metrics": {
+        "velocity": "82%",
+        "confidence": "94%"
+      },
+      "context": "Gathered simulated data for Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:01.641Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 82%.",
+      "focus": "Stakeholders expect measurable KPIs and transparency"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:01.644Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "82%",
+      "confidence": "94%",
+      "generatedAt": "2026-03-29T10:18:01.644Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:01.647Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "intake",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:01.650Z",
+    "agent": "ResearchAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "summarize",
+      "insight": "Legacy systems contribute to operational friction across teams",
+      "metrics": {
+        "velocity": "56%",
+        "confidence": "88%"
+      },
+      "context": "Gathered simulated data for Synthesize Summary"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:01.654Z",
+    "agent": "DecisionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "summarize",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Synthesize Summary using metric 56%.",
+      "focus": "Legacy systems contribute to operational friction across teams"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:01.657Z",
+    "agent": "ActionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "56%",
+      "confidence": "88%",
+      "generatedAt": "2026-03-29T10:18:01.657Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:01.660Z",
+    "agent": "VerificationAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "summarize",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:01.663Z",
+    "agent": "ResearchAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "email",
+      "insight": "Leadership is focused on rapid mobilization",
+      "metrics": {
+        "velocity": "91%",
+        "confidence": "98%"
+      },
+      "context": "Gathered simulated data for Draft Report Email"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:01.666Z",
+    "agent": "DecisionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "email",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Draft Report Email using metric 91%.",
+      "focus": "Leadership is focused on rapid mobilization"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:01.669Z",
+    "agent": "ActionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "91%",
+      "confidence": "98%",
+      "generatedAt": "2026-03-29T10:18:01.669Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:01.672Z",
+    "agent": "VerificationAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "email",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:01.675Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:33.238Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:33.242Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Stakeholders expect measurable KPIs and transparency",
+      "metrics": {
+        "velocity": "38%",
+        "confidence": "97%"
+      },
+      "context": "Gathered simulated data for Understand Requirements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:33.245Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 38%.",
+      "focus": "Stakeholders expect measurable KPIs and transparency"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:33.248Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "38%",
+      "confidence": "97%",
+      "generatedAt": "2026-03-29T10:18:33.248Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:33.252Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "intake",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:33.255Z",
+    "agent": "ResearchAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "summarize",
+      "insight": "Legacy systems contribute to operational friction across teams",
+      "metrics": {
+        "velocity": "95%",
+        "confidence": "89%"
+      },
+      "context": "Gathered simulated data for Synthesize Summary"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:33.259Z",
+    "agent": "DecisionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "summarize",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Synthesize Summary using metric 95%.",
+      "focus": "Legacy systems contribute to operational friction across teams"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:33.263Z",
+    "agent": "ActionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "95%",
+      "confidence": "89%",
+      "generatedAt": "2026-03-29T10:18:33.263Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:33.267Z",
+    "agent": "VerificationAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "summarize",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:33.270Z",
+    "agent": "ResearchAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "email",
+      "insight": "Leadership is focused on rapid mobilization",
+      "metrics": {
+        "velocity": "92%",
+        "confidence": "99%"
+      },
+      "context": "Gathered simulated data for Draft Report Email"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:33.273Z",
+    "agent": "DecisionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "email",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Draft Report Email using metric 92%.",
+      "focus": "Leadership is focused on rapid mobilization"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:33.276Z",
+    "agent": "ActionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "92%",
+      "confidence": "99%",
+      "generatedAt": "2026-03-29T10:18:33.276Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:33.282Z",
+    "agent": "VerificationAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "email",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:18:33.287Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:30.603Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:30.609Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Today the team discussed a new product called SmartBottle",
+      "metrics": {
+        "velocity": "60%",
+        "confidence": "91%"
+      },
+      "context": "Transcript snippet: Today the team discussed a new product called SmartBottle",
+      "transcript": "Today the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students. The pricing strategy and manufacturing plan will be discussed in the next meeting."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:30.612Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 60%.",
+      "focus": "Today the team discussed a new product called SmartBottle"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:30.616Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "60%",
+      "confidence": "91%",
+      "generatedAt": "2026-03-29T10:43:30.616Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:30.619Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "intake",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:30.622Z",
+    "agent": "ResearchAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "summarize",
+      "insight": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "metrics": {
+        "velocity": "37%",
+        "confidence": "88%"
+      },
+      "context": "Transcript snippet: The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "transcript": "Today the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students. The pricing strategy and manufacturing plan will be discussed in the next meeting."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:30.625Z",
+    "agent": "DecisionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "summarize",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Synthesize Summary using metric 37%.",
+      "focus": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:30.628Z",
+    "agent": "ActionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "37%",
+      "confidence": "88%",
+      "generatedAt": "2026-03-29T10:43:30.628Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:30.631Z",
+    "agent": "VerificationAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "summarize",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:30.635Z",
+    "agent": "ResearchAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "email",
+      "insight": "The app will send reminders to users to drink water and track hydration levels",
+      "metrics": {
+        "velocity": "62%",
+        "confidence": "100%"
+      },
+      "context": "Transcript snippet: The app will send reminders to users to drink water and track hydration levels",
+      "transcript": "Today the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students. The pricing strategy and manufacturing plan will be discussed in the next meeting."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:30.637Z",
+    "agent": "DecisionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "email",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Draft Report Email using metric 62%.",
+      "focus": "The app will send reminders to users to drink water and track hydration levels"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:30.640Z",
+    "agent": "ActionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "62%",
+      "confidence": "100%",
+      "generatedAt": "2026-03-29T10:43:30.640Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:30.643Z",
+    "agent": "VerificationAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "email",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:30.646Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:47.050Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:47.053Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Today the team discussed a new product called SmartBottle",
+      "metrics": {
+        "velocity": "36%",
+        "confidence": "98%"
+      },
+      "context": "Transcript snippet: Today the team discussed a new product called SmartBottle",
+      "transcript": "Today the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students. The pricing strategy and manufacturing plan will be discussed in the next meeting."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:47.057Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 36%.",
+      "focus": "Today the team discussed a new product called SmartBottle"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:47.060Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "36%",
+      "confidence": "98%",
+      "generatedAt": "2026-03-29T10:43:47.060Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:47.063Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "intake",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:47.066Z",
+    "agent": "ResearchAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "summarize",
+      "insight": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "metrics": {
+        "velocity": "99%",
+        "confidence": "83%"
+      },
+      "context": "Transcript snippet: The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "transcript": "Today the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students. The pricing strategy and manufacturing plan will be discussed in the next meeting."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:47.068Z",
+    "agent": "DecisionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "summarize",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Synthesize Summary using metric 99%.",
+      "focus": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:47.071Z",
+    "agent": "ActionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "99%",
+      "confidence": "83%",
+      "generatedAt": "2026-03-29T10:43:47.071Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:47.077Z",
+    "agent": "VerificationAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "summarize",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:47.081Z",
+    "agent": "ResearchAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "email",
+      "insight": "The app will send reminders to users to drink water and track hydration levels",
+      "metrics": {
+        "velocity": "38%",
+        "confidence": "98%"
+      },
+      "context": "Transcript snippet: The app will send reminders to users to drink water and track hydration levels",
+      "transcript": "Today the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students. The pricing strategy and manufacturing plan will be discussed in the next meeting."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:47.085Z",
+    "agent": "DecisionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "email",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Draft Report Email using metric 38%.",
+      "focus": "The app will send reminders to users to drink water and track hydration levels"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:47.087Z",
+    "agent": "ActionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "38%",
+      "confidence": "98%",
+      "generatedAt": "2026-03-29T10:43:47.087Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:47.090Z",
+    "agent": "VerificationAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "email",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:43:47.093Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:47:48.462Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:47:48.466Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Leadership is focused on rapid mobilization",
+      "metrics": {
+        "velocity": "54%",
+        "confidence": "100%"
+      },
+      "context": "Transcript snippet: Leadership is focused on rapid mobilization",
+      "transcript": "Leadership is focused on rapid mobilization. Stakeholders expect measurable KPIs and transparency. Legacy systems contribute to operational friction across teams"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:47:48.468Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 54%.",
+      "focus": "Leadership is focused on rapid mobilization"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:47:48.471Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "54%",
+      "confidence": "100%",
+      "generatedAt": "2026-03-29T10:47:48.471Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:47:48.473Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "intake",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:47:48.475Z",
+    "agent": "ResearchAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "summarize",
+      "insight": "Stakeholders expect measurable KPIs and transparency",
+      "metrics": {
+        "velocity": "77%",
+        "confidence": "97%"
+      },
+      "context": "Transcript snippet: Stakeholders expect measurable KPIs and transparency",
+      "transcript": "Leadership is focused on rapid mobilization. Stakeholders expect measurable KPIs and transparency. Legacy systems contribute to operational friction across teams"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:47:48.477Z",
+    "agent": "DecisionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "summarize",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Synthesize Summary using metric 77%.",
+      "focus": "Stakeholders expect measurable KPIs and transparency"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:47:48.478Z",
+    "agent": "ActionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "77%",
+      "confidence": "97%",
+      "generatedAt": "2026-03-29T10:47:48.478Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:47:48.479Z",
+    "agent": "VerificationAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "summarize",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:47:48.481Z",
+    "agent": "ResearchAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "email",
+      "insight": "Legacy systems contribute to operational friction across teams",
+      "metrics": {
+        "velocity": "82%",
+        "confidence": "86%"
+      },
+      "context": "Transcript snippet: Legacy systems contribute to operational friction across teams",
+      "transcript": "Leadership is focused on rapid mobilization. Stakeholders expect measurable KPIs and transparency. Legacy systems contribute to operational friction across teams"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:47:48.482Z",
+    "agent": "DecisionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "email",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Draft Report Email using metric 82%.",
+      "focus": "Legacy systems contribute to operational friction across teams"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:47:48.483Z",
+    "agent": "ActionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "82%",
+      "confidence": "86%",
+      "generatedAt": "2026-03-29T10:47:48.483Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:47:48.485Z",
+    "agent": "VerificationAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "email",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:47:48.486Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:06.548Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:06.556Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Today the team discussed a new product called SmartBottle",
+      "metrics": {
+        "velocity": "88%",
+        "confidence": "94%"
+      },
+      "context": "Transcript snippet: Today the team discussed a new product called SmartBottle",
+      "transcript": "Today the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students. The pricing strategy and manufacturing plan will be discussed in the next meeting."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:06.563Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 88%.",
+      "focus": "Today the team discussed a new product called SmartBottle"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:06.573Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "88%",
+      "confidence": "94%",
+      "generatedAt": "2026-03-29T10:50:06.573Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:06.580Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "intake",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:06.587Z",
+    "agent": "ResearchAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "summarize",
+      "insight": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "metrics": {
+        "velocity": "95%",
+        "confidence": "82%"
+      },
+      "context": "Transcript snippet: The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "transcript": "Today the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students. The pricing strategy and manufacturing plan will be discussed in the next meeting."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:06.594Z",
+    "agent": "DecisionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "summarize",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Synthesize Summary using metric 95%.",
+      "focus": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:06.602Z",
+    "agent": "ActionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "95%",
+      "confidence": "82%",
+      "generatedAt": "2026-03-29T10:50:06.602Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:06.607Z",
+    "agent": "VerificationAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "summarize",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:06.615Z",
+    "agent": "ResearchAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "email",
+      "insight": "The app will send reminders to users to drink water and track hydration levels",
+      "metrics": {
+        "velocity": "96%",
+        "confidence": "81%"
+      },
+      "context": "Transcript snippet: The app will send reminders to users to drink water and track hydration levels",
+      "transcript": "Today the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students. The pricing strategy and manufacturing plan will be discussed in the next meeting."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:06.621Z",
+    "agent": "DecisionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "email",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Draft Report Email using metric 96%.",
+      "focus": "The app will send reminders to users to drink water and track hydration levels"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:06.628Z",
+    "agent": "ActionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "96%",
+      "confidence": "81%",
+      "generatedAt": "2026-03-29T10:50:06.628Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:06.637Z",
+    "agent": "VerificationAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "email",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:06.643Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:36.143Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:36.149Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "Today the team discussed a new product called SmartBottle",
+      "metrics": {
+        "velocity": "88%",
+        "confidence": "89%"
+      },
+      "context": "Transcript snippet: Today the team discussed a new product called SmartBottle",
+      "transcript": "Today the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students. The pricing strategy and manufacturing plan will be discussed in the next meeting."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:36.155Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 88%.",
+      "focus": "Today the team discussed a new product called SmartBottle"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:36.157Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "88%",
+      "confidence": "89%",
+      "generatedAt": "2026-03-29T10:50:36.157Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:36.160Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "intake",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:36.162Z",
+    "agent": "ResearchAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "summarize",
+      "insight": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "metrics": {
+        "velocity": "53%",
+        "confidence": "97%"
+      },
+      "context": "Transcript snippet: The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "transcript": "Today the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students. The pricing strategy and manufacturing plan will be discussed in the next meeting."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:36.164Z",
+    "agent": "DecisionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "summarize",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Synthesize Summary using metric 53%.",
+      "focus": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:36.167Z",
+    "agent": "ActionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "53%",
+      "confidence": "97%",
+      "generatedAt": "2026-03-29T10:50:36.167Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:36.170Z",
+    "agent": "VerificationAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "summarize",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:36.172Z",
+    "agent": "ResearchAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "email",
+      "insight": "The app will send reminders to users to drink water and track hydration levels",
+      "metrics": {
+        "velocity": "85%",
+        "confidence": "88%"
+      },
+      "context": "Transcript snippet: The app will send reminders to users to drink water and track hydration levels",
+      "transcript": "Today the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students. The pricing strategy and manufacturing plan will be discussed in the next meeting."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:36.175Z",
+    "agent": "DecisionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "email",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Draft Report Email using metric 85%.",
+      "focus": "The app will send reminders to users to drink water and track hydration levels"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:36.177Z",
+    "agent": "ActionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "85%",
+      "confidence": "88%",
+      "generatedAt": "2026-03-29T10:50:36.177Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:36.180Z",
+    "agent": "VerificationAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "email",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:50:36.183Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:51:01.277Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:51:01.281Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "metrics": {
+        "velocity": "83%",
+        "confidence": "88%"
+      },
+      "context": "Transcript snippet: MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:51:01.284Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 83%.",
+      "focus": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:51:01.289Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "83%",
+      "confidence": "88%",
+      "generatedAt": "2026-03-29T10:51:01.289Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:51:01.292Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "intake",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:51:01.294Z",
+    "agent": "ResearchAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "summarize",
+      "insight": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "metrics": {
+        "velocity": "43%",
+        "confidence": "81%"
+      },
+      "context": "Transcript snippet: The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:51:01.297Z",
+    "agent": "DecisionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "summarize",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Synthesize Summary using metric 43%.",
+      "focus": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:51:01.300Z",
+    "agent": "ActionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "43%",
+      "confidence": "81%",
+      "generatedAt": "2026-03-29T10:51:01.300Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:51:01.304Z",
+    "agent": "VerificationAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "summarize",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:51:01.309Z",
+    "agent": "ResearchAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "email",
+      "insight": "The app will send reminders to users to drink water and track hydration levels",
+      "metrics": {
+        "velocity": "27%",
+        "confidence": "80%"
+      },
+      "context": "Transcript snippet: The app will send reminders to users to drink water and track hydration levels",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:51:01.312Z",
+    "agent": "DecisionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "email",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Draft Report Email using metric 27%.",
+      "focus": "The app will send reminders to users to drink water and track hydration levels"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:51:01.315Z",
+    "agent": "ActionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "27%",
+      "confidence": "80%",
+      "generatedAt": "2026-03-29T10:51:01.315Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:51:01.318Z",
+    "agent": "VerificationAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "email",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:51:01.321Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:52:54.533Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:52:54.537Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "metrics": {
+        "velocity": "74%",
+        "confidence": "89%"
+      },
+      "context": "Transcript snippet: MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:52:54.541Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 74%.",
+      "focus": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:52:54.545Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "74%",
+      "confidence": "89%",
+      "generatedAt": "2026-03-29T10:52:54.544Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:52:54.548Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "intake",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:52:54.551Z",
+    "agent": "ResearchAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "summarize",
+      "insight": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "metrics": {
+        "velocity": "88%",
+        "confidence": "88%"
+      },
+      "context": "Transcript snippet: The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:52:54.555Z",
+    "agent": "DecisionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "summarize",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Synthesize Summary using metric 88%.",
+      "focus": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:52:54.558Z",
+    "agent": "ActionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "88%",
+      "confidence": "88%",
+      "generatedAt": "2026-03-29T10:52:54.558Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:52:54.590Z",
+    "agent": "VerificationAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "summarize",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:52:54.632Z",
+    "agent": "ResearchAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "email",
+      "insight": "The app will send reminders to users to drink water and track hydration levels",
+      "metrics": {
+        "velocity": "42%",
+        "confidence": "92%"
+      },
+      "context": "Transcript snippet: The app will send reminders to users to drink water and track hydration levels",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:52:54.636Z",
+    "agent": "DecisionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "email",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Draft Report Email using metric 42%.",
+      "focus": "The app will send reminders to users to drink water and track hydration levels"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:52:54.640Z",
+    "agent": "ActionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "42%",
+      "confidence": "92%",
+      "generatedAt": "2026-03-29T10:52:54.640Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:52:54.659Z",
+    "agent": "VerificationAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "email",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:52:54.663Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:53:07.233Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:53:07.239Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "metrics": {
+        "velocity": "48%",
+        "confidence": "87%"
+      },
+      "context": "Transcript snippet: MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:53:07.244Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 48%.",
+      "focus": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:53:07.247Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "48%",
+      "confidence": "87%",
+      "generatedAt": "2026-03-29T10:53:07.247Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:53:07.251Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "intake",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:53:07.254Z",
+    "agent": "ResearchAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "summarize",
+      "insight": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "metrics": {
+        "velocity": "89%",
+        "confidence": "95%"
+      },
+      "context": "Transcript snippet: The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:53:07.258Z",
+    "agent": "DecisionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "summarize",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Synthesize Summary using metric 89%.",
+      "focus": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:53:07.262Z",
+    "agent": "ActionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "89%",
+      "confidence": "95%",
+      "generatedAt": "2026-03-29T10:53:07.262Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:53:07.265Z",
+    "agent": "VerificationAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "summarize",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:53:07.269Z",
+    "agent": "ResearchAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "email",
+      "insight": "The app will send reminders to users to drink water and track hydration levels",
+      "metrics": {
+        "velocity": "51%",
+        "confidence": "85%"
+      },
+      "context": "Transcript snippet: The app will send reminders to users to drink water and track hydration levels",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:53:07.272Z",
+    "agent": "DecisionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "email",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Draft Report Email using metric 51%.",
+      "focus": "The app will send reminders to users to drink water and track hydration levels"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:53:07.277Z",
+    "agent": "ActionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "51%",
+      "confidence": "85%",
+      "generatedAt": "2026-03-29T10:53:07.277Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:53:07.280Z",
+    "agent": "VerificationAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "email",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:53:07.284Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:57:31.381Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:57:31.389Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "metrics": {
+        "velocity": "97%",
+        "confidence": "87%"
+      },
+      "context": "Transcript snippet: MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:57:31.394Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 97%.",
+      "focus": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:57:31.399Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "97%",
+      "confidence": "87%",
+      "generatedAt": "2026-03-29T10:57:31.399Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:57:31.405Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "intake",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:57:31.409Z",
+    "agent": "ResearchAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "summarize",
+      "insight": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "metrics": {
+        "velocity": "33%",
+        "confidence": "99%"
+      },
+      "context": "Transcript snippet: The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:57:31.414Z",
+    "agent": "DecisionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "summarize",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Synthesize Summary using metric 33%.",
+      "focus": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:57:31.418Z",
+    "agent": "ActionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "33%",
+      "confidence": "99%",
+      "generatedAt": "2026-03-29T10:57:31.418Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:57:31.422Z",
+    "agent": "VerificationAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "summarize",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:57:31.426Z",
+    "agent": "ResearchAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "email",
+      "insight": "The app will send reminders to users to drink water and track hydration levels",
+      "metrics": {
+        "velocity": "82%",
+        "confidence": "95%"
+      },
+      "context": "Transcript snippet: The app will send reminders to users to drink water and track hydration levels",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:57:31.430Z",
+    "agent": "DecisionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "email",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Draft Report Email using metric 82%.",
+      "focus": "The app will send reminders to users to drink water and track hydration levels"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:57:31.434Z",
+    "agent": "ActionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "82%",
+      "confidence": "95%",
+      "generatedAt": "2026-03-29T10:57:31.434Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:57:31.440Z",
+    "agent": "VerificationAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "email",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T10:57:31.443Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:03:42.867Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Understand Requirements",
+        "Synthesize Summary",
+        "Draft Report Email"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:03:42.871Z",
+    "agent": "ResearchAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "intake",
+      "insight": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "metrics": {
+        "velocity": "66%",
+        "confidence": "95%"
+      },
+      "context": "Transcript snippet: MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:03:42.876Z",
+    "agent": "DecisionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "intake",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Understand Requirements using metric 66%.",
+      "focus": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:03:42.879Z",
+    "agent": "ActionAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "66%",
+      "confidence": "95%",
+      "generatedAt": "2026-03-29T11:03:42.879Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:03:42.883Z",
+    "agent": "VerificationAgent",
+    "step": "Understand Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "intake",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:03:42.887Z",
+    "agent": "ResearchAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "summarize",
+      "insight": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "metrics": {
+        "velocity": "97%",
+        "confidence": "99%"
+      },
+      "context": "Transcript snippet: The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:03:42.892Z",
+    "agent": "DecisionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "summarize",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Synthesize Summary using metric 97%.",
+      "focus": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:03:42.896Z",
+    "agent": "ActionAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "97%",
+      "confidence": "99%",
+      "generatedAt": "2026-03-29T11:03:42.896Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:03:42.900Z",
+    "agent": "VerificationAgent",
+    "step": "Synthesize Summary",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "summarize",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:03:42.903Z",
+    "agent": "ResearchAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "email",
+      "insight": "The app will send reminders to users to drink water and track hydration levels",
+      "metrics": {
+        "velocity": "76%",
+        "confidence": "89%"
+      },
+      "context": "Transcript snippet: The app will send reminders to users to drink water and track hydration levels",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:03:42.908Z",
+    "agent": "DecisionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "email",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Draft Report Email using metric 76%.",
+      "focus": "The app will send reminders to users to drink water and track hydration levels"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:03:42.912Z",
+    "agent": "ActionAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "76%",
+      "confidence": "89%",
+      "generatedAt": "2026-03-29T11:03:42.912Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:03:42.916Z",
+    "agent": "VerificationAgent",
+    "step": "Draft Report Email",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "email",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:03:42.920Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:04:12.041Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Discovery & Requirements",
+        "Research & Data",
+        "Delivery & Communication"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:04:12.046Z",
+    "agent": "ResearchAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "discovery",
+      "insight": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "metrics": {
+        "velocity": "81%",
+        "confidence": "91%"
+      },
+      "context": "Transcript snippet: MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:04:12.050Z",
+    "agent": "DecisionAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "discovery",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Discovery & Requirements using metric 81%.",
+      "focus": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:04:12.054Z",
+    "agent": "ActionAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "81%",
+      "confidence": "91%",
+      "generatedAt": "2026-03-29T11:04:12.054Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:04:12.058Z",
+    "agent": "VerificationAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "discovery",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:04:12.062Z",
+    "agent": "ResearchAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "research",
+      "insight": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "metrics": {
+        "velocity": "39%",
+        "confidence": "99%"
+      },
+      "context": "Transcript snippet: The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:04:12.066Z",
+    "agent": "DecisionAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "research",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Research & Data using metric 39%.",
+      "focus": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:04:12.070Z",
+    "agent": "ActionAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "39%",
+      "confidence": "99%",
+      "generatedAt": "2026-03-29T11:04:12.070Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:04:12.075Z",
+    "agent": "VerificationAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "research",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:04:12.079Z",
+    "agent": "ResearchAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "delivery",
+      "insight": "The app will send reminders to users to drink water and track hydration levels",
+      "metrics": {
+        "velocity": "29%",
+        "confidence": "91%"
+      },
+      "context": "Transcript snippet: The app will send reminders to users to drink water and track hydration levels",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:04:12.083Z",
+    "agent": "DecisionAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "delivery",
+      "actionType": "write_summary",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Delivery & Communication using metric 29%.",
+      "focus": "The app will send reminders to users to drink water and track hydration levels"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:04:12.087Z",
+    "agent": "ActionAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "29%",
+      "confidence": "91%",
+      "generatedAt": "2026-03-29T11:04:12.087Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:04:12.090Z",
+    "agent": "VerificationAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "delivery",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:04:12.094Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:05:54.861Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Discovery & Requirements",
+        "Research & Data",
+        "Delivery & Communication"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:05:54.875Z",
+    "agent": "ResearchAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "discovery",
+      "insight": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "metrics": {
+        "velocity": "78%",
+        "confidence": "95%"
+      },
+      "context": "Transcript snippet: MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:05:54.880Z",
+    "agent": "DecisionAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "discovery",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Discovery & Requirements using metric 78%.",
+      "focus": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:05:54.884Z",
+    "agent": "ActionAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "78%",
+      "confidence": "95%",
+      "generatedAt": "2026-03-29T11:05:54.884Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:05:54.890Z",
+    "agent": "VerificationAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "discovery",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:05:54.894Z",
+    "agent": "ResearchAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "research",
+      "insight": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "metrics": {
+        "velocity": "63%",
+        "confidence": "81%"
+      },
+      "context": "Transcript snippet: The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:05:54.899Z",
+    "agent": "DecisionAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "research",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Research & Data using metric 63%.",
+      "focus": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:05:54.902Z",
+    "agent": "ActionAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "63%",
+      "confidence": "81%",
+      "generatedAt": "2026-03-29T11:05:54.902Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:05:54.907Z",
+    "agent": "VerificationAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "research",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:05:54.910Z",
+    "agent": "ResearchAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "delivery",
+      "insight": "The app will send reminders to users to drink water and track hydration levels",
+      "metrics": {
+        "velocity": "95%",
+        "confidence": "96%"
+      },
+      "context": "Transcript snippet: The app will send reminders to users to drink water and track hydration levels",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:05:54.914Z",
+    "agent": "DecisionAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "delivery",
+      "actionType": "write_summary",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Delivery & Communication using metric 95%.",
+      "focus": "The app will send reminders to users to drink water and track hydration levels"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:05:54.919Z",
+    "agent": "ActionAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "95%",
+      "confidence": "96%",
+      "generatedAt": "2026-03-29T11:05:54.919Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:05:54.923Z",
+    "agent": "VerificationAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "delivery",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:05:54.927Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:08:45.802Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Discovery & Requirements",
+        "Research & Data",
+        "Delivery & Communication"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:08:45.806Z",
+    "agent": "ResearchAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "discovery",
+      "insight": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "metrics": {
+        "velocity": "64%",
+        "confidence": "93%"
+      },
+      "context": "Transcript snippet: MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:08:45.810Z",
+    "agent": "DecisionAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "discovery",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Discovery & Requirements using metric 64%.",
+      "focus": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:08:45.814Z",
+    "agent": "ActionAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "64%",
+      "confidence": "93%",
+      "generatedAt": "2026-03-29T11:08:45.814Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:08:45.818Z",
+    "agent": "VerificationAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "discovery",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:08:45.823Z",
+    "agent": "ResearchAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "research",
+      "insight": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "metrics": {
+        "velocity": "54%",
+        "confidence": "96%"
+      },
+      "context": "Transcript snippet: The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:08:45.827Z",
+    "agent": "DecisionAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "research",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Research & Data using metric 54%.",
+      "focus": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:08:45.833Z",
+    "agent": "ActionAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "54%",
+      "confidence": "96%",
+      "generatedAt": "2026-03-29T11:08:45.833Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:08:45.837Z",
+    "agent": "VerificationAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "research",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:08:45.842Z",
+    "agent": "ResearchAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "delivery",
+      "insight": "The app will send reminders to users to drink water and track hydration levels",
+      "metrics": {
+        "velocity": "99%",
+        "confidence": "87%"
+      },
+      "context": "Transcript snippet: The app will send reminders to users to drink water and track hydration levels",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:08:45.846Z",
+    "agent": "DecisionAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "delivery",
+      "actionType": "write_summary",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Delivery & Communication using metric 99%.",
+      "focus": "The app will send reminders to users to drink water and track hydration levels"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:08:45.849Z",
+    "agent": "ActionAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "99%",
+      "confidence": "87%",
+      "generatedAt": "2026-03-29T11:08:45.849Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:08:45.854Z",
+    "agent": "VerificationAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "delivery",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:08:45.857Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:12.991Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Discovery & Requirements",
+        "Research & Data",
+        "Delivery & Communication"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:12.997Z",
+    "agent": "ResearchAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "discovery",
+      "insight": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "metrics": {
+        "velocity": "42%",
+        "confidence": "84%"
+      },
+      "context": "Transcript snippet: MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.036Z",
+    "agent": "DecisionAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "discovery",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Discovery & Requirements using metric 42%.",
+      "focus": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.092Z",
+    "agent": "ActionAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "42%",
+      "confidence": "84%",
+      "generatedAt": "2026-03-29T11:09:13.092Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.097Z",
+    "agent": "VerificationAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "discovery",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.113Z",
+    "agent": "ResearchAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "research",
+      "insight": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "metrics": {
+        "velocity": "80%",
+        "confidence": "99%"
+      },
+      "context": "Transcript snippet: The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.121Z",
+    "agent": "DecisionAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "research",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Research & Data using metric 80%.",
+      "focus": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.126Z",
+    "agent": "ActionAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "80%",
+      "confidence": "99%",
+      "generatedAt": "2026-03-29T11:09:13.126Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.130Z",
+    "agent": "VerificationAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "research",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.135Z",
+    "agent": "ResearchAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "delivery",
+      "insight": "The app will send reminders to users to drink water and track hydration levels",
+      "metrics": {
+        "velocity": "42%",
+        "confidence": "83%"
+      },
+      "context": "Transcript snippet: The app will send reminders to users to drink water and track hydration levels",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.139Z",
+    "agent": "DecisionAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "delivery",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Delivery & Communication using metric 42%.",
+      "focus": "The app will send reminders to users to drink water and track hydration levels"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.143Z",
+    "agent": "ActionAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "42%",
+      "confidence": "83%",
+      "generatedAt": "2026-03-29T11:09:13.143Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.146Z",
+    "agent": "VerificationAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "delivery",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.150Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.459Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Discovery & Requirements",
+        "Research & Data",
+        "Delivery & Communication"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.464Z",
+    "agent": "ResearchAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "discovery",
+      "insight": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "metrics": {
+        "velocity": "88%",
+        "confidence": "97%"
+      },
+      "context": "Transcript snippet: MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.468Z",
+    "agent": "DecisionAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "discovery",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Discovery & Requirements using metric 88%.",
+      "focus": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.472Z",
+    "agent": "ActionAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "88%",
+      "confidence": "97%",
+      "generatedAt": "2026-03-29T11:09:13.472Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.476Z",
+    "agent": "VerificationAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "discovery",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.479Z",
+    "agent": "ResearchAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "research",
+      "insight": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "metrics": {
+        "velocity": "59%",
+        "confidence": "95%"
+      },
+      "context": "Transcript snippet: The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.483Z",
+    "agent": "DecisionAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "research",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Research & Data using metric 59%.",
+      "focus": "The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.489Z",
+    "agent": "ActionAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "59%",
+      "confidence": "95%",
+      "generatedAt": "2026-03-29T11:09:13.488Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.492Z",
+    "agent": "VerificationAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "research",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.496Z",
+    "agent": "ResearchAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "delivery",
+      "insight": "The app will send reminders to users to drink water and track hydration levels",
+      "metrics": {
+        "velocity": "61%",
+        "confidence": "87%"
+      },
+      "context": "Transcript snippet: The app will send reminders to users to drink water and track hydration levels",
+      "transcript": "MEETING TRANSCRIPT:\r\nToday the team discussed a new product called SmartBottle. The SmartBottle is a smart water bottle that tracks daily water intake and connects to a mobile application using Bluetooth. The app will send reminders to users to drink water and track hydration levels.\r\n\r\nThe design team will complete the UI design by next Friday. The development team will start backend development and mobile app integration next week. The marketing team will start preparing the product launch campaign and social media promotions.\r\n\r\nThe product launch is planned for the next quarter. The target audience includes fitness enthusiasts, office workers, and students.\r\n\r\nTASK:\r\nGenerate product summary, create task list, and draft an email to the team."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.501Z",
+    "agent": "DecisionAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "delivery",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Delivery & Communication using metric 61%.",
+      "focus": "The app will send reminders to users to drink water and track hydration levels"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.505Z",
+    "agent": "ActionAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "61%",
+      "confidence": "87%",
+      "generatedAt": "2026-03-29T11:09:13.505Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.509Z",
+    "agent": "VerificationAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "delivery",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:09:13.512Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:10:53.040Z",
+    "agent": "PlannerAgent",
+    "step": "Task Plan",
+    "status": "info",
+    "message": "Planner created steps",
+    "details": {
+      "task": "Generate a project summary from input text and create an email report.",
+      "steps": [
+        "Discovery & Requirements",
+        "Research & Data",
+        "Delivery & Communication"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:10:53.045Z",
+    "agent": "ResearchAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "discovery",
+      "insight": "In today’s meeting, the marketing team discussed the strategy for the upcoming product launch",
+      "metrics": {
+        "velocity": "35%",
+        "confidence": "90%"
+      },
+      "context": "Transcript snippet: In today’s meeting, the marketing team discussed the strategy for the upcoming product launch",
+      "transcript": "In today’s meeting, the marketing team discussed the strategy for the upcoming product launch. The team decided to focus on social media marketing, influencer collaborations, and online advertisements. The content team will prepare promotional videos and social media posts. The design team will create banners and advertisements.\r\n\r\nRahul will coordinate with influencers and manage collaborations. Sneha will handle social media content scheduling. The advertising budget will be finalized by the finance team next week. The marketing campaign is planned to start from next month."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:10:53.085Z",
+    "agent": "DecisionAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "discovery",
+      "actionType": "write_summary",
+      "tone": "collaborative",
+      "directive": "Use the collaborative tone while fulfilling Discovery & Requirements using metric 35%.",
+      "focus": "In today’s meeting, the marketing team discussed the strategy for the upcoming product launch"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:10:53.094Z",
+    "agent": "ActionAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "35%",
+      "confidence": "90%",
+      "generatedAt": "2026-03-29T11:10:53.094Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:10:53.104Z",
+    "agent": "VerificationAgent",
+    "step": "Discovery & Requirements",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "discovery",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:10:53.112Z",
+    "agent": "ResearchAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "research",
+      "insight": "The team decided to focus on social media marketing, influencer collaborations, and online advertisements",
+      "metrics": {
+        "velocity": "60%",
+        "confidence": "90%"
+      },
+      "context": "Transcript snippet: The team decided to focus on social media marketing, influencer collaborations, and online advertisements",
+      "transcript": "In today’s meeting, the marketing team discussed the strategy for the upcoming product launch. The team decided to focus on social media marketing, influencer collaborations, and online advertisements. The content team will prepare promotional videos and social media posts. The design team will create banners and advertisements.\r\n\r\nRahul will coordinate with influencers and manage collaborations. Sneha will handle social media content scheduling. The advertising budget will be finalized by the finance team next week. The marketing campaign is planned to start from next month."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:10:53.121Z",
+    "agent": "DecisionAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "research",
+      "actionType": "write_summary",
+      "tone": "analytical",
+      "directive": "Use the analytical tone while fulfilling Research & Data using metric 60%.",
+      "focus": "The team decided to focus on social media marketing, influencer collaborations, and online advertisements"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:10:53.134Z",
+    "agent": "ActionAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "60%",
+      "confidence": "90%",
+      "generatedAt": "2026-03-29T11:10:53.134Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:10:53.145Z",
+    "agent": "VerificationAgent",
+    "step": "Research & Data",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "research",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:10:53.158Z",
+    "agent": "ResearchAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Data collection complete",
+    "details": {
+      "stepId": "delivery",
+      "insight": "The content team will prepare promotional videos and social media posts",
+      "metrics": {
+        "velocity": "53%",
+        "confidence": "86%"
+      },
+      "context": "Transcript snippet: The content team will prepare promotional videos and social media posts",
+      "transcript": "In today’s meeting, the marketing team discussed the strategy for the upcoming product launch. The team decided to focus on social media marketing, influencer collaborations, and online advertisements. The content team will prepare promotional videos and social media posts. The design team will create banners and advertisements.\r\n\r\nRahul will coordinate with influencers and manage collaborations. Sneha will handle social media content scheduling. The advertising budget will be finalized by the finance team next week. The marketing campaign is planned to start from next month."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:10:53.172Z",
+    "agent": "DecisionAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Decision made",
+    "details": {
+      "stepId": "delivery",
+      "actionType": "compose_email",
+      "tone": "insightful",
+      "directive": "Use the insightful tone while fulfilling Delivery & Communication using metric 53%.",
+      "focus": "The content team will prepare promotional videos and social media posts"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:10:53.185Z",
+    "agent": "ActionAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Action executed",
+    "details": {
+      "velocity": "53%",
+      "confidence": "86%",
+      "generatedAt": "2026-03-29T11:10:53.185Z"
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:10:53.198Z",
+    "agent": "VerificationAgent",
+    "step": "Delivery & Communication",
+    "status": "info",
+    "message": "Verification passed.",
+    "details": {
+      "stepId": "delivery",
+      "success": true,
+      "missing": [],
+      "notes": "Verification passed."
+    }
+  },
+  {
+    "timestamp": "2026-03-29T11:10:53.211Z",
+    "agent": "WorkflowEngine",
+    "step": "Complete",
+    "status": "info",
+    "message": "Workflow completed successfully",
+    "details": {
+      "outputs": 3
+    }
+  }
+]
